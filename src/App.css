@@ -1,0 +1,184 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+.encabezado {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.encabezado h1 {
+  color: #2563eb;
+  font-size: 36px;
+}
+
+.encabezado p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.login {
+  max-width: 450px;
+  margin: auto;
+}
+
+.tarjeta h2 {
+  margin-bottom: 10px;
+  color: #1e40af;
+}
+
+.tarjeta p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+input {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 15px;
+}
+
+input:focus {
+  outline: 2px solid #93c5fd;
+  border-color: #2563eb;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 7px;
+  background: #2563eb;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.boton-secundario {
+  background: #dc2626;
+}
+
+.boton-secundario:hover {
+  background: #b91c1c;
+}
+
+.boton-recargar {
+  margin-bottom: 20px;
+}
+
+.tabla-contenedor {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #eff6ff;
+  color: #1e40af;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+.sin-datos {
+  text-align: center;
+  color: #64748b;
+  padding: 25px;
+}
+
+.mensaje {
+  margin: 20px auto;
+  padding: 14px;
+  max-width: 700px;
+  background: #dbeafe;
+  color: #1e40af;
+  border-radius: 8px;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  margin-top: 35px;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+  .contenedor {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .tarjeta {
+    padding: 20px;
+  }
+
+  .encabezado h1 {
+    font-size: 28px;
+  }
+}
