@@ -149,7 +149,7 @@ function App() {
             <label htmlFor="password">Contraseña</label>
             <input
               id="password"
-              type="password"
+              type="password"npm run dev
               placeholder="Ingresa tu contraseña"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
